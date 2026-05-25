@@ -1,0 +1,173 @@
+{
+  "fetched_at": "2026-05-25T08:03:55.283155",
+  "total_fetched": 80,
+  "total_matched": 20,
+  "domains": {
+    "semiconductor": [
+      {
+        "title": "The Chip That Made Hardware Rewriteable",
+        "summary": "Many of the world’s most advanced electronic systems—including Internet routers , wireless base stations , medical imaging scanners , and some artificial intelligence tools —depend on field-programmable gate arrays . Computer chips with internal hardware circuits, the FPGAs can be reconfigured after",
+        "link": "https://spectrum.ieee.org/fpga-chip-ieee-milestone",
+        "source": "IEEE Spectrum",
+        "score": 0.56,
+        "published": "Tue, 28 Apr 2026 18:00:02 +0000"
+      },
+      {
+        "title": "The Steam Controller’s “drop-in” charger almost started a fire for this owner",
+        "summary": "Keep the charging puck’s exposed pins far away from anything metal.",
+        "link": "https://arstechnica.com/gaming/2026/05/psa-the-steam-controllers-magnetic-charger-can-be-a-fire-hazard/",
+        "source": "ArsTechnica",
+        "score": 0.426,
+        "published": "Fri, 22 May 2026 16:24:11 +0000"
+      },
+      {
+        "title": "First-generation Chromecast users stressed by devices suddenly failing",
+        "summary": "Google tells Ars it fixed the first-gen Chromecast bug.",
+        "link": "https://arstechnica.com/gadgets/2026/05/original-chromecast-lives-devices-back-on-after-mysteriously-breaking-this-week/",
+        "source": "ArsTechnica",
+        "score": 0.418,
+        "published": "Fri, 22 May 2026 21:42:59 +0000"
+      },
+      {
+        "title": "US scrambles to stop Internet users re-creating dead pilots’ voices",
+        "summary": "Workaround flouts law that bans NTSB disclosures of cockpit audio recordings.",
+        "link": "https://arstechnica.com/ai/2026/05/ai-users-re-create-dead-pilots-voices-from-crash-investigation-docs/",
+        "source": "ArsTechnica",
+        "score": 0.414,
+        "published": "Fri, 22 May 2026 19:39:04 +0000"
+      }
+    ],
+    "ai_llm": [
+      {
+        "title": "Andrew Ng: Unbiggen AI",
+        "summary": "Andrew Ng has serious street cred in artificial intelligence. He pioneered the use of graphics processing units (GPUs) to train deep learning models in the late 2000s with his students at Stanford University , cofounded Google Brain in 2011, and then served for three years as chief scientist for Bai",
+        "link": "https://spectrum.ieee.org/andrew-ng-data-centric-ai",
+        "source": "IEEE Spectrum",
+        "score": 0.631,
+        "published": "Wed, 09 Feb 2022 15:31:12 +0000"
+      },
+      {
+        "title": "Agentic AI for Robot Teams",
+        "summary": "This presentation highlights recent efforts at the Johns Hopkins Applied Physics Laboratory to advance agentic AI for collaborative robotic teams. It begins by framing the core challenges of enabling autonomy, coordination, and adaptability across heterogeneous systems, then introduces a scalable ar",
+        "link": "https://events.bizzabo.com/867156",
+        "source": "IEEE Spectrum",
+        "score": 0.617,
+        "published": "Mon, 18 May 2026 10:00:01 +0000"
+      },
+      {
+        "title": "How AI Will Change Chip Design",
+        "summary": "The end of Moore’s Law is looming. Engineers and designers can do only so much to miniaturize transistors and pack as many of them as possible into chips . So they’re turning to other approaches to chip design, incorporating technologies like AI into the process. Samsung, for instance, is adding AI ",
+        "link": "https://spectrum.ieee.org/ai-chip-design-matlab",
+        "source": "IEEE Spectrum",
+        "score": 0.605,
+        "published": "Tue, 08 Feb 2022 14:00:01 +0000"
+      },
+      {
+        "title": "Better Hardware Could Turn Zeros into AI Heroes",
+        "summary": "When it comes to AI models, size matters. Even though some artificial-intelligence experts warn that scaling up large language models (LLMs) is hitting diminishing performance returns, companies are still coming out with ever larger AI tools. Meta’s latest Llama release had a staggering 2 trillion p",
+        "link": "https://spectrum.ieee.org/sparse-ai",
+        "source": "IEEE Spectrum",
+        "score": 0.605,
+        "published": "Tue, 28 Apr 2026 18:03:40 +0000"
+      },
+      {
+        "title": "Google I/O showed how the path for AI-driven science is shifting",
+        "summary": "During Tuesday’s Google I/O keynote, Demis Hassabis, the CEO of Google DeepMind, proclaimed that we are currently “standing in the foothills of the singularity.” It was a striking statement—the singularity is the theoretical future moment when AI rapidly exceeds human intelligence and dramatically t",
+        "link": "https://www.technologyreview.com/2026/05/22/1137813/google-i-o-showed-how-the-path-for-ai-science-is-shifting/",
+        "source": "MIT Tech Review",
+        "score": 0.599,
+        "published": "Fri, 22 May 2026 10:00:00 +0000"
+      },
+      {
+        "title": "Neutralizing the Gigascale Problem: How to Solve the Physical Power Paradox of Extreme AI Training Loads",
+        "summary": "This sponsored article is brought to you by Ampace . As AI workloads grow to gigascale levels, the global data center industry has hit a hidden physical wall. The real bottleneck is no longer just the thermal limit of the chip or the capacity of the cooling system — it is the dynamic resilience of t",
+        "link": "https://spectrum.ieee.org/gigascale-ai-datacenter-power",
+        "source": "IEEE Spectrum",
+        "score": 0.588,
+        "published": "Tue, 12 May 2026 17:15:15 +0000"
+      },
+      {
+        "title": "Roundtables: Can AI Learn to Understand the World?",
+        "summary": "Listen to the session or watch below AI companies want to build systems that understand the external world and overcome the limitations of LLMs. Recent developments have brought world models to the forefront of the AI discussion. Watch a conversation with editor in chief Mat Honan, senior AI editor ",
+        "link": "https://www.technologyreview.com/2026/05/21/1137756/roundtables-can-ai-learn-to-understand-the-world/",
+        "source": "MIT Tech Review",
+        "score": 0.576,
+        "published": "Thu, 21 May 2026 20:41:05 +0000"
+      },
+      {
+        "title": "Hark raises $700M Series A for its secretive ‘universal’ AI interface",
+        "summary": "Hark expects to release its first multimodal models this summer, which it says will power a personal AI platform that works with existing products and services. The company expects to follow that with hardware devices built specifically for those systems.",
+        "link": "https://techcrunch.com/2026/05/21/hark-raises-700m-series-a-for-its-secretive-universal-ai-interface/",
+        "source": "TechCrunch AI",
+        "score": 0.567,
+        "published": "Thu, 21 May 2026 14:00:00 +0000"
+      },
+      {
+        "title": "With $1 Cyberattacks on the Rise, Durable Defenses Pay Off",
+        "summary": "Transforming a newly discovered software vulnerability into a cyberattack used to take months. Today—as the recent headlines over Anthropic’s Project Glasswing have shown —generative AI can do the job in minutes, often for less than a dollar of cloud-computing time. But while large language models p",
+        "link": "https://spectrum.ieee.org/ai-cyberattacks-memory-safe-code",
+        "source": "IEEE Spectrum",
+        "score": 0.566,
+        "published": "Thu, 30 Apr 2026 14:00:01 +0000"
+      },
+      {
+        "title": "AI is being used to resurrect the voices of dead pilots",
+        "summary": "People used AI on a spectrogram image of cockpit recordings to reconstruct them, forcing the NTSB to temporarily block access to its docket system.",
+        "link": "https://techcrunch.com/2026/05/22/ai-is-being-used-to-resurrect-the-voices-of-dead-pilots/",
+        "source": "TechCrunch AI",
+        "score": 0.557,
+        "published": "Fri, 22 May 2026 23:03:33 +0000"
+      }
+    ],
+    "new_energy_battery": [
+      {
+        "title": "SEM-Guided Low-kV FIB Finishing for Leading-Edge Semiconductor Failure Analysis",
+        "summary": "Discover how the ZEISS Crossbeam 750 FIBSEM sets a new benchmark for precise TEM lamella prep, tomography, and advanced nanofabrication. This delivers better resolution, better SNR, larger usable FOV, and shorter acquisition times. Learn how uninterrupted FIB milling will reduce damage and rework, a",
+        "link": "https://events.bizzabo.com/868497/home",
+        "source": "IEEE Spectrum",
+        "score": 0.507,
+        "published": "Thu, 21 May 2026 10:00:02 +0000"
+      },
+      {
+        "title": "Elon Musk has given up on solar power (on Earth)",
+        "summary": "Elon Muks's xAI has gone all in on natural gas, while SpaceX is obsessed with orbital data centers. What happened to the \"solar-electric economy\" he promised?",
+        "link": "https://techcrunch.com/2026/05/23/elon-musk-has-given-up-on-solar-power-on-earth/",
+        "source": "TechCrunch AI",
+        "score": 0.435,
+        "published": "Sat, 23 May 2026 13:00:00 +0000"
+      },
+      {
+        "title": "Soaring solar and a surge in hydro push more coal off the US grid",
+        "summary": "The first data from 2026 seem to indicate that last year was an oddity.",
+        "link": "https://arstechnica.com/science/2026/05/soaring-solar-and-a-surge-in-hydro-push-more-coal-off-the-us-grid/",
+        "source": "ArsTechnica",
+        "score": 0.43,
+        "published": "Fri, 22 May 2026 17:22:42 +0000"
+      },
+      {
+        "title": "The Enhanced Games fit right in with the rest of 2026’s longevity vibes",
+        "summary": "This Sunday, a group of 42 athletes will gather in Las Vegas to compete in a somewhat unusual sporting competition. Participants in the inaugural Enhanced Games are being encouraged to take performance-enhancing drugs. The goal is to “push the boundaries of human performance.” The games’ organizers ",
+        "link": "https://www.technologyreview.com/2026/05/22/1137753/the-enhanced-games-fit-right-in-with-the-rest-of-2026s-longevity-vibes/",
+        "source": "MIT Tech Review",
+        "score": 0.415,
+        "published": "Fri, 22 May 2026 09:00:00 +0000"
+      },
+      {
+        "title": "AI put \"synthetic quotes\" in his book. But this author wants to keep using it.",
+        "summary": "Steven Rosenbaum explains how inaccurate quotes got into his book The Future of Truth .",
+        "link": "https://arstechnica.com/ai/2026/05/ai-put-synthetic-quotes-in-his-book-but-this-author-wants-to-keep-using-it/",
+        "source": "ArsTechnica",
+        "score": 0.412,
+        "published": "Fri, 22 May 2026 14:05:56 +0000"
+      },
+      {
+        "title": "Review: The Mandalorian and Grogu is ... fine",
+        "summary": "The plot is predictable, the fight scenes are meh, but you can't beat the charm of that little green Grogu.",
+        "link": "https://arstechnica.com/culture/2026/05/review-the-mandalorian-and-grogu-is-average-star-wars-no-more-no-less/",
+        "source": "ArsTechnica",
+        "score": 0.387,
+        "published": "Fri, 22 May 2026 18:30:06 +0000"
+      }
+    ]
+  }
+}
